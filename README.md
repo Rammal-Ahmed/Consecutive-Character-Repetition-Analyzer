@@ -70,7 +70,7 @@ python longest_repeat.py
 
 ## About me
 
-**Rammal Ahmed**
+# **Rammal Ahmed**
 
 **AI & Data Science Enthusiast** | **Microsoft Dynamics 365 CRM Developer** | **Power Platform** | **UI/UX Designer** | **Graphic Designer & Illustrator**
 
